@@ -1,0 +1,15 @@
+# Rust build output
+/target
+**/target
+
+# Backtrace / debug
+*.pdb
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Cargo lockfile: keep it for binaries/apps (this repo), commit it.
+# (No ignore line for Cargo.lock — we want it tracked.)

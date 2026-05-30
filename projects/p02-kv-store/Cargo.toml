@@ -1,0 +1,15 @@
+[package]
+name = "p02-kv-store"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = { workspace = true }
+
+[[bin]]
+name = "kv"
+path = "src/main.rs"
+
+[lib]
+name = "kvstore"
+path = "src/lib.rs"

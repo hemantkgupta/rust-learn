@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "projects/p01-guessing-game",
+    "projects/p02-kv-store",
+]
+
+# Shared dependency versions live here so every project pins the same ones.
+# Projects opt in with e.g. `rand = { workspace = true }`.
+[workspace.dependencies]
+rand = "0.8"
+anyhow = "1"
+thiserror = "1"
